@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If this skill helps your work, cite the repository."
+title: "Codex Voice Agent"
+type: software
+version: 1.0.0
+date-released: 2026-08-01
+authors:
+  - name: "Lynto Labs"
+repository-code: "https://github.com/Rag-hubk/codex-voice-agent"
+url: "https://github.com/Rag-hubk/codex-voice-agent"
+license: MIT
+keywords:
+  - codex
+  - voice agent
+  - speech to speech
+  - openai realtime
+  - hugging face
+  - stt
+  - tts

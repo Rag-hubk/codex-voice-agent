@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Voice Agent"
+  short_description: "Build and debug open voice agents"
+  default_prompt: "Use $codex-voice-agent to design, run, integrate, or debug an open-source realtime voice agent."

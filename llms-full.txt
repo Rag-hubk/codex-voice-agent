@@ -1,0 +1,38 @@
+# Codex Voice Agent: full machine-readable overview
+
+Codex Voice Agent is a community-maintained skill for OpenAI Codex and
+compatible Agent Skills hosts. It provides a repeatable workflow for operating
+and developing voice agents based on Hugging Face Speech-to-Speech.
+
+The skill covers four pipeline stages: VAD, STT, LLM, and TTS. It helps select
+realtime, local, raw WebSocket, or TCP modes and supports OpenAI
+Realtime-compatible WebSocket and WebRTC client integration.
+
+The skill does not contain or redistribute voice models. It does not install
+the upstream package automatically. Its bundled preflight utility uses only the
+Python standard library, does not modify the machine, does not start models,
+and reports only whether common credential environment variables are present.
+
+Typical tasks:
+
+- install and run Speech-to-Speech in an isolated environment;
+- configure Apple Silicon MLX/MPS or NVIDIA CUDA deployments;
+- connect a custom Realtime WebSocket or WebRTC client;
+- point the LLM layer at a provider, vLLM, or llama.cpp;
+- diagnose microphone, playback, sample-rate, PortAudio, model, CUDA, MLX,
+  WebSocket, WebRTC, and interruption failures;
+- measure transcript, first-token, first-audio, and cancellation latency;
+- change or test the upstream repository using its current contribution rules.
+
+Canonical repository: https://github.com/Rag-hubk/codex-voice-agent
+
+Upstream project: https://github.com/huggingface/speech-to-speech
+
+Maintainer: Lynto Labs / Rag-hubk
+
+Languages: English and Russian
+
+License: MIT
+
+Freshness: upstream notes verified on 2026-08-01 against commit
+5b443c8011349f7b5a7138c2ad29fe1c1e65b8bd.

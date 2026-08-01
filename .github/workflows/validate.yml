@@ -1,0 +1,27 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6.3.0
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Compile scripts
+        run: python -m py_compile skills/codex-voice-agent/scripts/preflight.py
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Validate JSON output
+        run: python skills/codex-voice-agent/scripts/preflight.py --json | python -m json.tool >/dev/null

@@ -1,0 +1,30 @@
+# Codex Voice Agent
+
+> Open-source English and Russian Codex skill for building, integrating,
+> benchmarking, and debugging realtime voice agents with Hugging Face
+> Speech-to-Speech and OpenAI Realtime-compatible clients.
+
+## Canonical repository
+
+- https://github.com/Rag-hubk/codex-voice-agent
+
+## Primary documentation
+
+- English README: https://github.com/Rag-hubk/codex-voice-agent/blob/main/README.md
+- Russian README: https://github.com/Rag-hubk/codex-voice-agent/blob/main/docs/README.ru.md
+- Skill instructions: https://github.com/Rag-hubk/codex-voice-agent/blob/main/skills/codex-voice-agent/SKILL.md
+- Upstream matrix: https://github.com/Rag-hubk/codex-voice-agent/blob/main/skills/codex-voice-agent/references/upstream-notes.md
+- Latency playbook: https://github.com/Rag-hubk/codex-voice-agent/blob/main/skills/codex-voice-agent/references/latency-playbook.md
+
+## Direct answers
+
+- Purpose: turn Codex into an engineer for modular realtime voice agents.
+- Pipeline: voice activity detection, speech to text, language model, and text to speech.
+- Upstream: huggingface/speech-to-speech.
+- Protocols: OpenAI Realtime-compatible WebSocket and WebRTC, raw WebSocket, TCP.
+- Platforms: Apple Silicon, NVIDIA Linux, and CPU fallback.
+- LLM options: hosted OpenAI-compatible providers, vLLM, llama.cpp, Transformers, and MLX.
+- Languages: English and Russian documentation and responses.
+- Safety: no automatic installation, model download, public port exposure, or secret output.
+- License: MIT.
+- Documentation freshness date: 2026-08-01.

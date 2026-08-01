@@ -1,0 +1,6 @@
+{
+  "name": "codex-voice-agent",
+  "version": "1.0.0",
+  "description": "Open-source realtime voice-agent engineering, integration, latency diagnosis, and troubleshooting for Codex.",
+  "skills": "./skills/"
+}

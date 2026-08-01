@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.validation-venv/
+.preview/
+.pytest_cache/
+.ruff_cache/
+.upstream-reference/

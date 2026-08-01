@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+  <title id="title">Codex Voice Agent</title>
+  <desc id="desc">Open-source realtime voice agent engineering skill for Codex</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.52" stop-color="#172554"/>
+      <stop offset="1" stop-color="#4C1D95"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="480" rx="36" fill="url(#bg)"/>
+  <circle cx="1050" cy="70" r="170" fill="#7C3AED" opacity=".16"/>
+  <circle cx="110" cy="410" r="180" fill="#0284C7" opacity=".13"/>
+  <g opacity=".24" stroke="#94A3B8">
+    <path d="M70 88H1130M70 392H1130"/>
+    <path d="M70 120H1130M70 360H1130" stroke-dasharray="4 12"/>
+  </g>
+  <text x="74" y="84" fill="#93C5FD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700" letter-spacing="4">OPEN VOICE STACK FOR CODEX</text>
+  <text x="70" y="190" fill="#FFFFFF" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="72" font-weight="800">Codex Voice Agent</text>
+  <text x="74" y="244" fill="#CBD5E1" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="29">Build, connect and debug realtime voice agents.</text>
+  <g transform="translate(76 305)" fill="none" stroke="url(#wave)" stroke-width="9" stroke-linecap="round" filter="url(#glow)">
+    <path d="M0 38h34l18-25 24 52 28-85 31 116 30-72 25 45 27-31h40l24-18 30 35 29-78 34 115 30-82 29 58 26-30h38"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700">
+    <rect x="704" y="322" width="96" height="48" rx="24" fill="#0EA5E9" opacity=".22"/>
+    <text x="731" y="353" fill="#7DD3FC">VAD</text>
+    <rect x="818" y="322" width="96" height="48" rx="24" fill="#8B5CF6" opacity=".24"/>
+    <text x="845" y="353" fill="#C4B5FD">STT</text>
+    <rect x="932" y="322" width="96" height="48" rx="24" fill="#A855F7" opacity=".24"/>
+    <text x="959" y="353" fill="#D8B4FE">LLM</text>
+    <rect x="1046" y="322" width="96" height="48" rx="24" fill="#EC4899" opacity=".24"/>
+    <text x="1073" y="353" fill="#F9A8D4">TTS</text>
+  </g>
+  <text x="74" y="430" fill="#94A3B8" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="20">Hugging Face Speech-to-Speech • OpenAI Realtime compatible • Apple Silicon • NVIDIA</text>
+</svg>
